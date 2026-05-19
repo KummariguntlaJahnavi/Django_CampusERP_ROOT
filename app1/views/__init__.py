@@ -1,0 +1,2 @@
+from .department import get_departments,get_department,create_department, update_department,delete_department
+from .student import get_students,get_student,create_student, update_student,delete_student
